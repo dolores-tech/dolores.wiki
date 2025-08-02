@@ -45,6 +45,6 @@ Ten przykład wyświetli do 5 ogłoszeń z Warszawy.
 
 ## Więcej informacji
 
-Aktualizacje i aktualności : [Dolores](https://dolores.sex)
+[Dolores](https://dolores.sex)
 
 
