@@ -41,10 +41,4 @@ Ten przykład wyświetli do 5 ogłoszeń z Warszawy.
 - Aktywna wtyczka **Dolores**
 - Połączenie z API ogłoszeń (ustawienia w panelu wtyczki)
 
----
-
-## Więcej informacji
-
-[Dolores](https://dolores.sex)
-
 
