@@ -1,0 +1,1 @@
+Witaj na Dolores Wiki, poświęconej wtyczce wordpress do wyświetlania ogłoszeń z portalu Dolores.
