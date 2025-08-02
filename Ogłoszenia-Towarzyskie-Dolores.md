@@ -38,7 +38,7 @@ Ten przykład wyświetli do 5 ogłoszeń z Warszawy.
 ## Wymagania
 
 - Zainstalowany WordPress (wersja 6.0 lub nowsza)
-- Aktywna wtyczka **Dolores Ogłoszenia**
+- Aktywna wtyczka **Dolores**
 - Połączenie z API ogłoszeń (ustawienia w panelu wtyczki)
 
 ---
